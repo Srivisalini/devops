@@ -1,0 +1,10 @@
+torch==1.13.1
+torchvision==0.14.1
+numpy==1.23.5
+streamlit
+pillow==9.5.0
+opencv-python==4.8.0.76
+matplotlib==3.7.2
+tensorboardX==2.6
+torchsummary==1.5.1
+
